@@ -13,6 +13,10 @@ A 3D Slicer extension that estimates absorbed dose from one quantitative SPECT/C
 - 147 automated tests for the calculation library
 - `Python` `3D Slicer` `Qt` `NumPy`
 
+### [KubeHeal](https://github.com/Faisalshenawy/kubeheal)
+A research prototype for self-healing Kubernetes: a local LLM diagnoses faults and a safety policy checks the action before it runs. My Master's project.
+- `Python` `Kubernetes` `Prometheus` `Ollama` `Chaos Mesh`
+
 ### QC Platform for Nuclear Medicine
 Automates quality control reporting for nuclear medicine equipment. *(Private repository; demonstration on request.)*
 - `Python`
